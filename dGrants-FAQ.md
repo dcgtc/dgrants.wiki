@@ -14,6 +14,6 @@ What we’re looking to do is turn Grants into an open source protocol, one whic
 ### A: A grant is an open source public goods project that has the opportunity to receive community funding and find user traction.
 
 ## Q: What is a Grant Round
-### A: Grant rounds are collections of grants that are subject to additional funding through a matching pool for a given period of time (e.g. quarterly for Gitcoin Grant Rounds). They are not any different from a "matching round". On top of the individual amount these projects raise from contributors, there is also a portion of the grant round matching pool that is awarded to each grant based on a quadratic funding model. You can find more information here on quadratic funding.
+### A: Grant rounds are collections of grants that are subject to additional funding through a matching pool for a given period of time (e.g. quarterly for Gitcoin Grant Rounds). They are not any different from a "matching round". On top of the individual amount these projects raise from contributors, there is also a portion of the grant round matching pool that is awarded to each grant based on a quadratic funding model.
 
 
